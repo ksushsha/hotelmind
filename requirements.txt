@@ -1,0 +1,5 @@
+numpy
+pandas
+plotly
+scikit-learn
+streamlit>=1.45
